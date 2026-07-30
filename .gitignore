@@ -1,0 +1,5 @@
+wordpress-default-values.yaml
+.DS_Store
+*.log
+.env
+*.pem
